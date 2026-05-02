@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv Static static_temp)",
+      "Bash(mv static_temp static)",
+      "Bash(mv static/Images static/images_temp)",
+      "Bash(mv static/images_temp static/images)"
+    ]
+  }
+}
